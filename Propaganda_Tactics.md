@@ -15,7 +15,7 @@ Probably the most well-known tactic being used - the anti-Israeli crowd will bla
 
 My tactic here is to give a real example of how the other side does exactly that (easy to find these examples, I will add some resources for easier access) and show how these things are exactly the things that Hamas and the PA do
 
-## Throw a lot of false accusations for the sake of saying them
+### Throw a lot of false accusations for the sake of saying them
 This is another well-known tactic, also known as - if you repeat the same lie over and over again, people will start believing it
 When this tactic is used, you will see posts that, in response to anything you say, will not address anything you say but instead will just say that your country is a genocider baby-killer ethno-cleansing, European white colonizer, apartheid terror state (or something along these lines)
 The main goal of these things is to influence other readers to believe it, so they keep repeating these over and over
@@ -23,7 +23,7 @@ The main goal of these things is to influence other readers to believe it, so th
 My tactic is to call them out exactly - saying that they can repeat these lies, but it will not make them real, and then to address at least some of these accusations show how false they are
 We will address some of these accusations in specific pages
 
-## Multi-layered claims
+### Multi-layered claims
 This is one of my favorites! I am pretty sure there is another, more professional, name for these things, but since I am not a professional, I will use my made-up name for it 🎃
 Multi layered claims are of the following structure - “Given the implicit _false claim A_ I claim that _false claim b_”
 Using this structure the author is trying to make you try to debunk claim B, and by that admitting that claim A is true when it isn’t, or at least getting you to “play in their court” which will usually take you to places where you will have a harder time.
